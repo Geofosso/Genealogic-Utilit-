@@ -3,6 +3,12 @@
     "titolo": "Come fare una ricerca genealogica",
     "url": "https://youtu.be/KNLogX_xbDs"
   },
+  "canale_url": "https://www.youtube.com/@bresciagenealogia",
+  "altri_video": [
+    { "url": "https://youtu.be/ae5PzDkyW4Q" },
+    { "url": "https://youtu.be/9hcEyrtLwd4" },
+    { "url": "https://youtu.be/7IAf2DvHogQ" }
+  ],
   "shop_url": "https://ko-fi.com/bresciagenealogia/shop",
   "prodotti_kofi": [
     {
