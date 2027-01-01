@@ -9,7 +9,7 @@
     { "url": "https://youtu.be/9hcEyrtLwd4" },
     { "url": "https://youtu.be/7IAf2DvHogQ" }
   ],
-  "shop_url": "https://ko-fi.com/bresciagenealogia/shop",
+    "shop_url": "https://ko-fi.com/bresciagenealogia/shop",
   "prodotti_kofi": [
     {
       "nome": "Origine delle Famiglie e dei Cognomi Bresciani, volume 1",
@@ -20,6 +20,11 @@
       "nome": "Dizionario Araldico - Guelfi Camaiani - ed.3 (1940) pdf-ocr",
       "url": "https://ko-fi.com/s/edd15158c4",
       "immagine_url": "https://storage.ko-fi.com/cdn/useruploads/display/d907add8-13b4-481a-87a2-2a771e6d38e5_dizionario-araldico.jpg"
+    },
+    {
+      "nome": "Estimo Visconteo di Brescia 1388",
+      "url": "https://ko-fi.com/s/57979437e0",
+      "immagine_url": "https://storage.ko-fi.com/cdn/useruploads/display/d10bb4fa-991e-485f-98b5-72736565581e_estimo-1388a.png"
     },
     {
       "nome": "Estimo di Brescia 1430-1442",
